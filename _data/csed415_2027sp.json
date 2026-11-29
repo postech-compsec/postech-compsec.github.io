@@ -1,0 +1,229 @@
+{
+  "course": "CSED415: Computer Security",
+  "term": "Spring 2027",
+  "termStart": "2027-03-02",
+  "termEnd": "2027-06-21",
+  "months": ["2027-03", "2027-04", "2027-05", "2027-06"],
+  "meetingDays": ["Mon", "Wed"],
+  "meetingTime": "03:30 PM - 04:45 PM",
+  "location": "Room 106, Science Building II",
+  "schedule": [
+    {
+      "date": "2027-03-03",
+      "day": "Wed",
+      "events": [
+        { "type": "lecture", "number": 1, "title": "Intro" }
+      ]
+    },
+    {
+      "date": "2027-03-08",
+      "day": "Mon",
+      "events": [
+        { "type": "lecture", "number": 2, "title": "The Fundamentals" }
+      ]
+    },
+    {
+      "date": "2027-03-10",
+      "day": "Wed",
+      "events": [
+        { "type": "lecture", "number": 3, "title": "Secure Coding" }
+      ]
+    },
+    {
+      "date": "2027-03-15",
+      "day": "Mon",
+      "events": [
+        { "type": "lecture", "number": 4, "title": "On Trusting Trust" }
+      ]
+    },
+    {
+      "date": "2027-03-17",
+      "day": "Wed",
+      "events": [
+        { "type": "lecture", "number": 5, "title": "Binary Analysis" }
+      ]
+    },
+    {
+      "date": "2027-03-22",
+      "day": "Mon",
+      "events": [
+        { "type": "lecture", "number": 6, "title": "Memory Safety" }
+      ]
+    },
+    {
+      "date": "2027-03-24",
+      "day": "Wed",
+      "events": [
+        { "type": "lecture", "number": 7, "title": "Attack and Defense" }
+      ]
+    },
+    {
+      "date": "2027-03-29",
+      "day": "Mon",
+      "events": [
+        { "type": "lecture", "number": 8, "label": "Rethinking Memory Safety" }
+      ]
+    },
+    {
+      "date": "2027-03-31",
+      "day": "Wed",
+      "events": [
+        { "type": "lecture", "number": 9, "title": "Symmetric Cryptography" }
+      ]
+    },
+    {
+      "date": "2027-04-05",
+      "day": "Mon",
+      "events": [
+        { "type": "lecture", "number": 10, "title": "Asymmetric Cryptography" }
+      ]
+    },
+    {
+      "date": "2027-04-07",
+      "day": "Wed",
+      "events": [
+        { "type": "lecture", "number": 11, "title": "Hash and Message Authentication Code" }
+      ]
+    },
+    {
+      "date": "2027-04-12",
+      "day": "Mon",
+      "events": [
+        { "type": "lecture", "number": 12, "title": "Digital Signatures and Certificates" }
+      ]
+    },
+    {
+      "date": "2027-04-14",
+      "day": "Wed",
+      "events": [
+        { "type": "lecture", "number": 13, "title": "TLS and HTTPs" }
+      ]
+    },
+    {
+      "date": "2027-04-19",
+      "day": "Mon",
+      "events": [
+        { "type": "lecture", "number": 14, "title": "Review of Labs, Team Project Introduction (Rec)" }
+      ]
+    },
+    {
+      "date": "2027-04-21",
+      "day": "Wed",
+      "events": [
+        { "type": "exam", "label": "Midterm Exam" }
+      ]
+    },
+    {
+      "date": "2027-04-26",
+      "day": "Mon",
+      "events": [
+        { "type": "holiday", "label": "Holiday (no class)" }
+      ]
+    },
+    {
+      "date": "2027-04-28",
+      "day": "Wed",
+      "events": [
+        { "type": "lecture", "number": 15, "title": "Review of Midterm Exam (Rec)" }
+      ]
+    },
+    {
+      "date": "2027-05-03",
+      "day": "Mon",
+      "events": [
+        { "type": "lecture", "number": 16, "title": "Authentication 1 (Rec)" }
+      ]
+    },
+    {
+      "date": "2027-05-05",
+      "day": "Wed",
+      "events": [
+        { "type": "lecture", "number": 17, "title": "Authentication 2 (Rec)" }
+      ]
+    },
+    {
+      "date": "2027-05-10",
+      "day": "Mon",
+      "events": [
+        { "type": "lecture", "number": 18, "title": "Web Authentication" }
+      ]
+    },
+    {
+      "date": "2027-05-12",
+      "day": "Wed",
+      "events": [
+        { "type": "lecture", "number": 19, "title": "CSRF and XSS" }
+      ]
+    },
+    {
+      "date": "2027-05-17",
+      "day": "Mon",
+      "events": [
+        { "type": "lecture", "number": 20, "title": "Access Control 1" }
+      ]
+    },
+    {
+      "date": "2027-05-19",
+      "day": "Wed",
+      "events": [
+        { "type": "lecture", "number": 21, "title": "Access Control 2" }
+      ]
+    },
+    {
+      "date": "2027-05-24",
+      "day": "Mon",
+      "events": [
+        { "type": "lecture", "number": 22, "title": "Malware" }
+      ]
+    },
+    {
+      "date": "2027-05-26",
+      "day": "Wed",
+      "events": [
+        { "type": "lecture", "number": 23, "title": "Anti-Malware" }
+      ]
+    },
+    {
+      "date": "2027-05-31",
+      "day": "Mon",
+      "events": [
+        { "type": "lecture", "number": 24, "title": "DoS and Firewall" }
+      ]
+    },
+    {
+      "date": "2027-06-02",
+      "day": "Wed",
+      "events": [
+        { "type": "lecture", "number": 25, "title": "DB Security" }
+      ]
+    },
+    {
+      "date": "2027-06-07",
+      "day": "Mon",
+      "events": [
+        { "type": "lecture", "number": 26, "title": "Software Testing" }
+      ]
+    },
+    {
+      "date": "2027-06-09",
+      "day": "Wed",
+      "events": [
+        { "type": "lecture", "number": 27, "title": "Project Presentation 1" }
+      ]
+    },
+    {
+      "date": "2027-06-14",
+      "day": "Mon",
+      "events": [
+        { "type": "lecture", "number": 28, "title": "Project Presentation 2" }
+      ]
+    },
+    {
+      "date": "2027-06-16",
+      "day": "Wed",
+      "events": [
+        { "type": "exam", "title": "Final Exam" }
+      ]
+    }
+  ]
+}
