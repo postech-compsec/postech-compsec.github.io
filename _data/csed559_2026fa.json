@@ -135,7 +135,7 @@
       "date": "2026-11-03",
       "day": "Tue",
       "events": [
-        { "type": "lecture", "number": 15, "title": "Review of Midterm Exam, Flipped Lab Introduction" },
+        { "type": "lecture", "number": 16, "title": "Review of Midterm Exam, Flipped Lab Introduction" },
         { "type": "lab_deadline", "lab": 6 }
       ]
     },
@@ -143,7 +143,7 @@
       "date": "2026-11-05",
       "day": "Thu",
       "events": [
-        { "type": "lecture", "number": 16, "title": "NX and ASLR" },
+        { "type": "lecture", "number": 17, "title": "NX and ASLR" },
         { "type": "lab_release", "lab": 7 }
       ]
     },
@@ -151,7 +151,7 @@
       "date": "2026-11-10",
       "day": "Tue",
       "events": [
-        { "type": "lecture", "number": 17, "title": "Review of Lab 07" },
+        { "type": "lecture", "number": 18, "title": "Review of Lab 07" },
         { "type": "lab_deadline", "lab": 7 }
       ]
     },
@@ -159,7 +159,7 @@
       "date": "2026-11-12",
       "day": "Thu",
       "events": [
-        { "type": "lecture", "number": 18, "title": "Format String Bugs" },
+        { "type": "lecture", "number": 19, "title": "Format String Bugs" },
         { "type": "lab_release", "lab": 8 }
       ]
     },
@@ -167,7 +167,7 @@
       "date": "2026-11-17",
       "day": "Tue",
       "events": [
-        { "type": "lecture", "number": 19, "title": "Review of Lab 08" },
+        { "type": "lecture", "number": 20, "title": "Review of Lab 08" },
         { "type": "lab_deadline", "lab": 8 }
       ]
     },
@@ -175,7 +175,7 @@
       "date": "2026-11-19",
       "day": "Thu",
       "events": [
-        { "type": "lecture", "number": 20, "title": "Return-Oriented Programming" },
+        { "type": "lecture", "number": 21, "title": "Return-Oriented Programming" },
         { "type": "lab_release", "lab": 9 }
       ]
     },
@@ -183,7 +183,7 @@
       "date": "2026-11-24",
       "day": "Tue",
       "events": [
-        { "type": "lecture", "number": 21, "title": "Review of Lab 09" },
+        { "type": "lecture", "number": 22, "title": "Review of Lab 09" },
         { "type": "lab_deadline", "lab": 9 }
       ]
     },
@@ -191,7 +191,7 @@
       "date": "2026-11-26",
       "day": "Thu",
       "events": [
-        { "type": "lecture", "number": 22, "title": "Logical Errors" },
+        { "type": "lecture", "number": 23, "title": "Logical Errors" },
         { "type": "lab_release", "lab": 10 }
       ]
     },
@@ -199,7 +199,7 @@
       "date": "2026-12-01",
       "day": "Tue",
       "events": [
-        { "type": "lecture", "number": 23, "title": "Review of Lab 10" },
+        { "type": "lecture", "number": 24, "title": "Review of Lab 10" },
         { "type": "lab_deadline", "lab": 10 }
       ]
     },
@@ -214,7 +214,7 @@
       "date": "2026-12-08",
       "day": "Tue",
       "events": [
-        { "type": "lecture", "number": 24, "title": "Heap" },
+        { "type": "lecture", "number": 25, "title": "Heap" },
         { "type": "lab_release", "lab": 11 }
       ]
     },
@@ -222,14 +222,14 @@
       "date": "2026-12-10",
       "day": "Thu",
       "events": [
-        { "type": "lecture", "number": 25, "title": "Fuzzing" }
+        { "type": "lecture", "number": 26, "title": "Fuzzing" }
       ]
     },
     {
       "date": "2026-12-15",
       "day": "Tue",
       "events": [
-        { "type": "lecture", "number": 26, "title": "Review of Lab 11" },
+        { "type": "lecture", "number": 27, "title": "Review of Lab 11" },
         { "type": "lab_deadline", "lab": 11 }
       ]
     },
@@ -237,7 +237,7 @@
       "date": "2026-12-17",
       "day": "Thu",
       "events": [
-        { "type": "lecture", "number": 27, "title": "Other Issues and Next Steps" }
+        { "type": "lecture", "number": 28, "title": "Other Issues and Next Steps" }
       ]
     },
     {
