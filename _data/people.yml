@@ -66,12 +66,6 @@ Interns:
   image: assets/people/minchan.jpg
   site: #
 
-- name: Jimin Jung
-  role: Undergrad intern
-  since: Fall 2025
-  image: assets/people/jimin.jpg
-  site: #
-
 - name: Gunha Go
   role: Undergrad intern
   since: Summer 2025
@@ -99,11 +93,18 @@ Interns:
 Alumni:
 - name: Jongsoo Han
   role: M.S. 2026
-  since: Fall 2024
+  since: Fall '24 - Spring '26
   image: assets/people/jongsoo.jpg
   site: https://jsoone24.github.io/
 
 Alumni (Undergraduate):
+- name: Jimin Jung
+  role: Undergrad intern
+  since: Fall '25 - Fall '26
+  image: assets/people/jimin.jpg
+  site: #
+  job: LG CNS
+
 - name: Youngwoo Kim
   role: Undergrad intern
   since: Summer '26 - Fall '26
