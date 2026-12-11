@@ -54,12 +54,6 @@ Interns:
   image: assets/people/juyoung.jpg
   site: #
 
-- name: Chansol Park
-  role: Undergrad intern
-  since: Summer 2026
-  image: assets/people/chansol.jpg
-  site: #
-
 - name: Minchan Kim
   role: Undergrad intern
   since: Summer 2026
@@ -104,6 +98,12 @@ Alumni (Undergraduate):
   image: assets/people/jimin.jpg
   site: #
   job: LG CNS
+
+- name: Chansol Park
+  role: Undergrad intern
+  since: Summer '26 - Fall '26
+  image: assets/people/chansol.jpg
+  site: #
 
 - name: Youngwoo Kim
   role: Undergrad intern
