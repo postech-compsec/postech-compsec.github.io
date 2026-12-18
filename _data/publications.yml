@@ -24,6 +24,7 @@
   loc: Baltimore, MD, USA
   file: "han:gap"
   code: "https://github.com/postech-compsec/GAP"
+  site: "https://jsoone24.github.io/GAP-intro/"
   slides: "han:gap-slides"
 
 - title: "SwarmBox: A Plug-and-Play Drone Swarm Framework for Streamlined Development and Comprehensive Analysis"

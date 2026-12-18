@@ -13,6 +13,8 @@
   - text: Open-Sourced Projects
   - text: SwarmBox
     href: /swarmbox/
+  - text: GAP
+    href: https://jsoone24.github.io/GAP-intro/
   # - text: Configuration
     # href: /docs/configuration/
   # - href: /docs/markdown/ # Undefined "text" will automatically get the title of the page at "href" (here "Markdown")
