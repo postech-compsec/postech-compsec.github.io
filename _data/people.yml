@@ -48,6 +48,12 @@ Graduate Students:
   site: #
 
 Interns:
+- name: Yumin Koh
+  role: Undergrad intern
+  since: Winter 2026
+  image: assets/people/yumin.jpg
+  site: https://github.com/raphael6413
+
 - name: Juyoung Park
   role: Undergrad intern
   since: Fall 2026

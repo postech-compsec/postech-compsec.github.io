@@ -85,6 +85,7 @@ in their daily lives.
 
 ## News
 
+- **<tt>[2026/12/29]</tt>** 👋 Yumin has joined CompSec Lab as an undergrad intern. Welcome aboard!
 - **<tt>[2026/10/21]</tt>** 🎉 SYMROS has been accepted to <a href="https://conf.researchr.org/track/icse-2027/icse-2027-research-track">ICSE 2027</a>. Congrats Jangseop and Jongsoo!
 - **<tt>[2026/09/07]</tt>** 👋 Juyoung has joined CompSec Lab as an undergrad intern. Welcome aboard!
 - **<tt>[2026/06/29]</tt>** 👋 Minchan, Chansol, Eugene, and Youngwoo have joined CompSec Lab as undergrad interns. Welcome aboard!
