@@ -68,5 +68,5 @@ develop systematic approaches to solving computational problems through
 hands-on programming exercises.
 
 * Audience: First-year undergraduate students
-* Syllabus & materials: [Fall 2026](#)
+* Slides: [Fall 2026](https://github.com/postech-compsec/csed101)
 
